@@ -1,0 +1,32 @@
+{
+  "name": "ada-agent-plugin",
+  "interface": {
+    "displayName": "AdaEngine"
+  },
+  "plugins": [
+    {
+      "name": "ada-studio",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ada-studio"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "adaengine-development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/adaengine-development"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

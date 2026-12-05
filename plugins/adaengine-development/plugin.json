@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "adaengine-development",
+  "version": "0.1.0",
+  "description": "Develop AdaEngine with its Swift, Spec Kit, testing, and review workflows.",
+  "author": {
+    "name": "AdaEngine"
+  },
+  "license": "MIT"
+}

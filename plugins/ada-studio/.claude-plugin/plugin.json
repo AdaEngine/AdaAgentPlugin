@@ -1,0 +1,9 @@
+{
+  "name": "ada-studio",
+  "version": "0.1.0",
+  "description": "Build games, author scenes and assets, and verify projects in Ada Studio.",
+  "author": {
+    "name": "AdaEngine"
+  },
+  "license": "MIT"
+}

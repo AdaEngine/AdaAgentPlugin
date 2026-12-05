@@ -1,0 +1,23 @@
+{
+  "name": "ada-agent-plugin",
+  "owner": {
+    "name": "AdaEngine"
+  },
+  "metadata": {
+    "description": "Skills for building games in Ada Studio and contributing to AdaEngine."
+  },
+  "plugins": [
+    {
+      "name": "ada-studio",
+      "source": "./plugins/ada-studio",
+      "description": "Build games, author scenes and assets, and verify projects in Ada Studio.",
+      "category": "Developer Tools"
+    },
+    {
+      "name": "adaengine-development",
+      "source": "./plugins/adaengine-development",
+      "description": "Develop AdaEngine with its Swift, Spec Kit, testing, and review workflows.",
+      "category": "Developer Tools"
+    }
+  ]
+}
