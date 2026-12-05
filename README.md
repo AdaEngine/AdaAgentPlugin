@@ -19,10 +19,8 @@ describe the workflow for that checkout.
 
 ## Codex
 
-From this repository:
-
 ```sh
-codex plugin marketplace add .
+codex plugin marketplace add AdaEngine/AdaAgentPlugin
 codex plugin add ada-studio@ada-agent-plugin
 codex plugin add adaengine-development@ada-agent-plugin
 ```
@@ -32,10 +30,8 @@ also appears in the desktop app's plugin browser.
 
 ## Claude Code
 
-From this repository:
-
 ```sh
-claude plugin marketplace add ./
+claude plugin marketplace add AdaEngine/AdaAgentPlugin
 claude plugin install ada-studio@ada-agent-plugin
 claude plugin install adaengine-development@ada-agent-plugin
 ```
@@ -47,12 +43,11 @@ When the AdaEngine guide names a Spec Kit skill like `$speckit-specify`, use
 
 ## Other Agent Skills clients
 
-Run these commands from the Ada project where you want to install the skills. Replace the path
-with the location of your AdaAgentPlugin checkout.
+Run these commands from the Ada project where you want to install the skills.
 
 ```sh
-npx skills add /path/to/AdaAgentPlugin --list
-npx skills add /path/to/AdaAgentPlugin --skill ada-project-orientation
+npx skills add AdaEngine/AdaAgentPlugin --list
+npx skills add AdaEngine/AdaAgentPlugin --skill ada-project-orientation
 ```
 
 Install related skills together when following a multi-skill workflow.
@@ -62,6 +57,9 @@ Install related skills together when following a multi-skill workflow.
 Edit the Ada-authored skills under `plugins/*/skills/` here. Update a skill and its supporting
 files together. Spec Kit generates `speckit-*` from the Ada repository's pinned integration and
 preset. Bring regenerated copies here when updating that integration.
+
+To test local changes before publishing, run the marketplace add command from this checkout
+with `.` for Codex or `./` for Claude Code as the source.
 
 For changes that ship with AdaEngine or Ada Studio, refresh the bundled copies in your checkout
 and include the resulting changes in Ada's next update. Studio packages these copies for offline
