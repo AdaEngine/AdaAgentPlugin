@@ -1,7 +1,7 @@
 {
   "name": "ada-studio",
-  "version": "0.1.0",
-  "description": "Build games, author scenes and assets, and verify projects in Ada Studio.",
+  "version": "0.2.0",
+  "description": "Build games and write AdaScript panels, system plugins and native extensions for Ada Studio.",
   "author": {
     "name": "AdaEngine"
   },
@@ -9,7 +9,7 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Ada Studio",
-    "shortDescription": "Build games, author scenes and assets, and verify projects in Ada Studio.",
+    "shortDescription": "Build games and author Ada Studio plugins.",
     "developerName": "AdaEngine",
     "category": "Developer Tools"
   }

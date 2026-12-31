@@ -4,7 +4,7 @@ Install the Ada skills in Codex, Claude Code, or another client that supports Ag
 
 | Plugin | Use it for | Try asking |
 | --- | --- | --- |
-| [Ada Studio](plugins/ada-studio/skills/) | Making games with Ada Studio. Covers project setup, AdaScript, scenes, assets, UI, and verification. | “Open my Ada project and help me build a playable 3D scene.” |
+| [Ada Studio](plugins/ada-studio/skills/) | Making games and writing Studio plugins. Covers AdaScript, panels, desktop system APIs and native extensions. | “Open my Ada project and help me build a playable 3D scene.” |
 | [AdaEngine Development](plugins/adaengine-development/skills/) | Contributing to the AdaEngine repository. Covers Swift, ECS, rendering, editor UI, Spec Kit, testing, and review. | “Find where AdaEngine dispatches ECS systems and explain how to test a change.” |
 
 Ada Studio skills that operate on the editor need a running Studio instance and a configured
@@ -16,6 +16,21 @@ duplicate entries.
 Contributor skills expect a checkout of [AdaEngine](https://github.com/AdaEngine/Ada) as the
 working directory. Its `AGENTS.md`, `.agents/knowledge/`, `.specify/`, and validation scripts
 describe the workflow for that checkout.
+
+## Write a plugin
+
+Choose a skill based on what the plugin needs to do.
+
+| Skill | Try asking |
+| --- | --- |
+| [ada-plugin-authoring](plugins/ada-studio/skills/ada-plugin-authoring/SKILL.md) | Should my import tool run as an engine plugin, a Studio service or a panel? |
+| [ada-studio-panels](plugins/ada-studio/skills/ada-studio-panels/SKILL.md) | Create a panel that edits the selected entity with Undo support. |
+| [ada-studio-system-plugins](plugins/ada-studio/skills/ada-studio-system-plugins/SKILL.md) | Query a local language model from AdaScript and save the answer in a folder I select. |
+| [ada-studio-native-extensions](plugins/ada-studio/skills/ada-studio-native-extensions/SKILL.md) | Package a C++ adapter, edit a buffer through a bounded view and release it. |
+
+Desktop system plugins require Studio tool API 5. Signed native extensions require protocol 5
+on Windows x64 or Linux x64. Installing a skill grants no file, network or process access.
+The user reviews those requests separately in the Studio project.
 
 ## Codex
 
