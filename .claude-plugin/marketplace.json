@@ -10,7 +10,7 @@
     {
       "name": "ada-studio",
       "source": "./plugins/ada-studio",
-      "description": "Build games, author scenes and assets, and verify projects in Ada Studio.",
+      "description": "Build games and write AdaScript panels, system plugins and native extensions for Ada Studio.",
       "category": "Developer Tools"
     },
     {
